@@ -9,7 +9,6 @@ C sample/tool for controlling Force Feedback (FF) devices on Linux.
 ## Requirements
 
 - Linux with evdev / force feedback support
-- gcc
 - Target event node (e.g., `/dev/input/event13`)
 
 ## Build & Run
