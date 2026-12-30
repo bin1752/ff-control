@@ -14,5 +14,6 @@ C sample/tool for controlling Force Feedback (FF) devices on Linux.
 ## Build & Run
 
 ```bash
+evtest (Check the event number)
 gcc control.c -o control
 sudo ./control /dev/input/event13
